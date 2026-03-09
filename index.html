@@ -372,16 +372,112 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 <div class="callout callout-note"><div class="callout-title">📌 수수료 참고</div><div>
 <p>수수료율은 매출 규모, 업종, 계약 조건에 따라 다릅니다. 초기에는 대부분 3.3~3.5% 수준이며, 매출 증가 시 협상 가능합니다.</p>
 </div></div>
-<h3 id="4-3-pg사-연동-절차">4-3. PG사 연동 절차</h3>
+<h3 id="4-3-pg사-심사-전-필수-셋팅-승인-조건">4-3. PG사 심사 전 필수 셋팅 (승인 조건)</h3>
+<div class="callout callout-warning"><div class="callout-title">⚠️ PG사 심사 탈락 주의!</div><div>
+<p>PG사는 가맹점 심사 시 <strong>쇼핑몰이 실제로 운영 가능한 상태인지</strong> 확인합니다.</p>
+<p>아래 항목이 미비하면 심사가 <strong>반려</strong>되거나 <strong>지연</strong>됩니다.</p>
+</div></div>
+<h4 id="서류-준비-심사-신청-전-필수">✅ 서류 준비 (심사 신청 전 필수)</h4>
+<table><thead><tr>
+<th>서류</th>
+<th>발급처</th>
+<th>소요 시간</th>
+<th>비고</th>
+</tr></thead><tbody>
+<tr>
+<td>사업자등록증</td>
+<td><a href="https://hometax.go.kr" target="_blank">홈택스</a></td>
+<td>즉시~1일</td>
+<td>간이/일반 모두 가능</td>
+</tr>
+<tr>
+<td>통신판매업 신고증</td>
+<td><a href="https://gov.kr" target="_blank">정부24</a></td>
+<td>3~5일</td>
+<td><strong>사업자등록 후 신청</strong></td>
+</tr>
+<tr>
+<td>대표자 신분증</td>
+<td>-</td>
+<td>-</td>
+<td>주민등록증 또는 운전면허증</td>
+</tr>
+<tr>
+<td>정산 통장 사본</td>
+<td>거래 은행</td>
+<td>즉시</td>
+<td>사업자 명의 통장</td>
+</tr>
+</tbody></table>
+<div class="callout callout-tip"><div class="callout-title">💡 통신판매업 신고 순서</div><div>
+<p>1. 홈택스에서 <strong>사업자등록</strong> 먼저 완료</p>
+<p>2. 정부24에서 <strong>통신판매업 신고</strong> (사업자번호 필요)</p>
+<p>3. 신고증 발급까지 3~5 영업일 소요</p>
+<p>4. 신고증 없이 PG 심사 신청하면 <strong>100% 반려</strong></p>
+</div></div>
+<h4 id="쇼핑몰-셋팅-심사-통과-필수-조건">✅ 쇼핑몰 셋팅 (심사 통과 필수 조건)</h4>
+<p>PG사 심사관이 쇼핑몰에 <strong>직접 접속해서 확인</strong>합니다. 아래 항목이 없으면 반려됩니다:</p>
+<p><strong>1. 상품 등록 (최소 1개 이상)</strong></p>
+<ul>
+<li>상품명, 가격, 상품 이미지, 상세 설명이 모두 있어야 함</li>
+<li>"테스트 상품", "임시" 같은 이름 ❌ → 실제 판매할 상품명으로</li>
+</ul>
+<p><strong>2. 사업자 정보 표시 (법적 필수)</strong></p>
+<ul>
+<li>Cafe24 관리자 → <strong>쇼핑몰 설정 → 기본 정보</strong></li>
+<p>  - 상호명 (사업자등록증과 동일)</p>
+<p>  - 대표자명</p>
+<p>  - 사업자등록번호</p>
+<p>  - 통신판매업 신고번호</p>
+<p>  - 사업장 주소</p>
+<p>  - 대표 전화번호</p>
+<p>  - 이메일</p>
+</ul>
+<div class="callout callout-danger"><div class="callout-title">📌 사업자 정보 미표시 = 심사 즉시 반려</div><div>
+<p>전자상거래법상 <strong>사업자 정보 미표시는 위법</strong>입니다.</p>
+<p>PG사가 가장 먼저 확인하는 항목이므로 반드시 입력하세요.</p>
+</div></div>
+<p><strong>3. 이용약관 및 개인정보처리방침 등록</strong></p>
+<ul>
+<li>Cafe24 관리자 → <strong>쇼핑몰 설정 → 약관 관리</strong></li>
+<p>  - 이용약관</p>
+<p>  - 개인정보 수집·이용 동의</p>
+<p>  - 개인정보처리방침</p>
+<li>Cafe24에서 <strong>기본 템플릿 제공</strong> → 상호명/연락처만 수정하면 OK</li>
+</ul>
+<p><strong>4. 배송/교환/반품 정책 명시</strong></p>
+<ul>
+<li>상품 상세페이지 하단 또는 별도 페이지에:</li>
+<p>  - 배송비 안내 (무료/유료 기준)</p>
+<p>  - 배송 소요일</p>
+<p>  - 교환/반품 절차 및 비용</p>
+<p>  - 환불 정책</p>
+</ul>
+<p><strong>5. 도메인 연결 (권장)</strong></p>
+<ul>
+<li>기본 도메인(<code>shop이름.cafe24.com</code>)도 심사 가능하지만</li>
+<li><strong>독립 도메인 연결 시 승인율 ↑</strong> (신뢰도 상승)</li>
+</ul>
+<h4 id="pg사-심사-체크리스트">✅ PG사 심사 체크리스트</h4>
+<pre><code class="lang-">
+□ 사업자등록증 발급 완료
+□ 통신판매업 신고증 발급 완료
+□ 쇼핑몰 상품 최소 1개 등록 (실제 상품명 + 이미지 + 가격)
+□ 사업자 정보 모두 입력 (상호/대표자/사업자번호/통판번호/주소/전화)
+□ 이용약관 + 개인정보처리방침 등록
+□ 배송/교환/반품 정책 명시
+□ 정산 통장 사본 준비
+□ 대표자 신분증 사본 준비
+</code></pre>
+<div class="callout callout-success"><div class="callout-title">✅ 이 체크리스트를 모두 완료한 후 PG사에 심사 신청하세요!</div><div>
+<p>보통 <strong>3~7 영업일</strong> 내 승인됩니다. 서류 미비 시 추가 1~2주 소요될 수 있습니다.</p>
+</div></div>
+<h3 id="4-4-pg사-연동-절차-심사-후">4-4. PG사 연동 절차 (심사 후)</h3>
 <ol>
 <li><strong>PG사 홈페이지에서 가맹점 신청</strong></li>
 <p>   - <a href="https://tosspayments.com" target="_blank">토스페이먼츠</a> → 가맹점 등록</p>
 <p>   - <a href="https://www.inicis.com" target="_blank">KG이니시스</a> → 온라인 가맹점 신청</p>
-<li><strong>필요 서류 제출</strong></li>
-<p>   - 사업자등록증 사본</p>
-<p>   - 대표자 신분증 사본</p>
-<p>   - 통신판매업 신고증</p>
-<p>   - 정산 받을 통장 사본</p>
+<li><strong>서류 제출</strong> (위 체크리스트 서류)</li>
 <li><strong>심사</strong> (보통 3~7 영업일)</li>
 <li><strong>승인 후 키(Key) 발급</strong> (상점 ID, API Key 등)</li>
 <li><strong>Cafe24 관리자 → 결제 → PG 설정</strong></li>
@@ -390,7 +486,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;backgrou
 <p>   - 결제수단 활성화 (신용카드, 계좌이체, 가상계좌, 휴대폰 결제)</p>
 <li><strong>테스트 결제</strong> 진행 후 정상 작동 확인</li>
 </ol>
-<h3 id="4-4-간편결제-추가-설정">4-4. 간편결제 추가 설정</h3>
+<h3 id="4-5-간편결제-추가-설정">4-5. 간편결제 추가 설정</h3>
 <p>아래 간편결제는 별도 가맹점 신청이 필요합니다:</p>
 <ul>
 <li><strong>네이버페이</strong>: <a href="https://admin.pay.naver.com" target="_blank">네이버페이 센터</a> → 가맹점 신청</li>
